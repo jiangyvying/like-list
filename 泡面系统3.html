@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>泡面管理系统</title>
+    <style>
+        body {
+  background-image: url("https://pic.616pic.com/bg_w1180/00/10/51/jV6ZyOdRRH.jpg!/fw/1120");
+  background-repeat: no-repeat;
+  background-size: cover;
+  text-align:center;
+  color:hsl(120,100%,25%)
+}
+        table, td, th {
+          border: 1px solid black;
+        }
+        
+        table {
+          width: 100%;
+          border-collapse: collapse
+        }
+        h2 {
+        color:hsl(120,100%,25%);
+        font-size: 60px
+        }
+        </style>
+</head>
+<body>
+
+<h2>泡面管理系统</h2>
+
+名称：<input id="name">
+价格：<input id="price">
+<button onclick="add()">添加</button>
+
+<br><br>
+
+<input id="search" placeholder="输入名称查找">
+<button onclick="find()">查找</button>
+<button onclick="show()">显示全部</button>
+<br><br>
+<table>
+    <tr>
+        <th>名称</th>
+        <th>价格</th>
+        <th>操作</th>
+    </tr>
+    <tbody id="list"></tbody>
+</table>
+
+<script src="泡面系统4.js"></script>
+
+</body>
+</html>
